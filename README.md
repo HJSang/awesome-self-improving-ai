@@ -11,7 +11,7 @@
 ![ModelCoEvo](https://img.shields.io/badge/Model:_Weights_+_Harness_Co--Evolution-12-B03A2E?style=for-the-badge)
 <br>
 ![Prompt](https://img.shields.io/badge/Harness:_Prompt_&_Context-11-7CC8FF?style=for-the-badge)
-![Memory](https://img.shields.io/badge/Harness:_Memory-26-4FA3E0?style=for-the-badge)
+![Memory](https://img.shields.io/badge/Harness:_Memory-27-4FA3E0?style=for-the-badge)
 ![Skills](https://img.shields.io/badge/Harness:_Skills-29-2F7FC0?style=for-the-badge)
 ![Workflow](https://img.shields.io/badge/Harness:_Workflow_Search-9-1F5F9A?style=for-the-badge)
 ![HarnessCode](https://img.shields.io/badge/Harness:_Self--Modifying_Code-27-123F6B?style=for-the-badge)
@@ -280,6 +280,7 @@ Experience is written into a persistent store that changes what the agent does n
 | [CASCADE](https://github.com/guosyjlu/CASCADE) | <img src="https://img.shields.io/github/stars/guosyjlu/CASCADE?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=ffd700" alt="Stars"> | 2026.05 | KCL (Guo, Du, …) | [arXiv 2605.06702](https://arxiv.org/abs/2605.06702) | **CASCADE: Case-Based Continual Adaptation for LLMs During Deployment** — plus the DTLBench deployment-time-learning benchmark |
 | [Faulty Memories](https://arxiv.org/abs/2605.12978) | [![Paper](https://img.shields.io/badge/📄-paper-845C40?style=for-the-badge)](https://arxiv.org/abs/2605.12978) | 2026.05 | — | [arXiv 2605.12978](https://arxiv.org/abs/2605.12978) | **Useful Memories Become Faulty When Continuously Updated by LLMs** — negative result: drift under continual LLM rewriting |
 | [AutoMem](https://arxiv.org/abs/2607.01224) | [![Paper](https://img.shields.io/badge/📄-paper-845C40?style=for-the-badge)](https://arxiv.org/abs/2607.01224) | 2026.07 | Wu, Zhu et al. | [arXiv 2607.01224](https://arxiv.org/abs/2607.01224) | **AutoMem: Automated Learning of Memory as a Cognitive Skill** |
+| [MixUA](https://arxiv.org/abs/2611.10439) | [![Paper](https://img.shields.io/badge/📄-paper-845C40?style=for-the-badge)](https://arxiv.org/abs/2611.10439) | 2026.11 | AWS Agentic AI / USC (Wang, Unal, …) | [arXiv 2611.10439](https://arxiv.org/abs/2611.10439) | **Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction** — distil user-agent trajectories into lessons, each stored at pair, user, agent or global scope; modifies *memory*, signal is the agents' own trajectories |
 
 <details>
 <summary>📝 <b>Strictness notes</b></summary>
